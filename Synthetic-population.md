@@ -1,4 +1,4 @@
-Synthetic population contains several levels of data, which includes:
+The synthetic population contains several levels of data, which includes:
 
 - [Base population](https://github.com/jzanetti/Syspop/wiki/Synthetic-population:-Base-population)
 - [Adding household information](https://github.com/jzanetti/Syspop/wiki/Synthetic-population:-adding-household)
