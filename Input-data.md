@@ -11,4 +11,6 @@
     - [1.3 Number of people for different gender _vs_ age](https://github.com/jzanetti/Syspop/wiki/Input:-population#13-number-of-people-for-different-gender-vs-age)
 
 - [2. Geography](https://github.com/jzanetti/Syspop/wiki/Input:-geography#2-geography)
-
+    - [2.1 Geography hierarchy](https://github.com/jzanetti/Syspop/wiki/Input:-geography#21-geography-hierarchy)
+    - [2.2 Geography (each area) location](https://github.com/jzanetti/Syspop/wiki/Input:-geography#22-geography-each-area-location)
+    - [2.3 Geography (each entity in an area) location](https://github.com/jzanetti/Syspop/wiki/Input:-geography#23-geography-each-entity-in-an-area-location)
