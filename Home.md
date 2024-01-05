@@ -7,3 +7,4 @@ _This page provides an overview and instructions for using the package._
 
 ## Contents:
 * [Input data](https://github.com/jzanetti/Syspop/wiki/Input-data)
+* [Synthetic population](https://github.com/jzanetti/Syspop/wiki/Synthetic-population)
