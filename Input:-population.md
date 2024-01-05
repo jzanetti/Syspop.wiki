@@ -10,7 +10,7 @@ The age must range from 0 to 100. For example:
 
 #### 1.1 Number of total people:
 
-| output_area |  0 | 1 | ... | 100 |
+| area        |  0 | 1 | ... | 100 |
 | ----------- |  - | - | --- | --- |
 | area1       |  30| 50| ... | 10  |
 | area2       |  50| 70| ... | 15  |
@@ -18,7 +18,7 @@ The age must range from 0 to 100. For example:
 
 #### 1.2 Number of people for different ethnicities _vs_ age:
 
-| output_area | ethnicity | 0 | 1 | ... | 100 |
+| area        | ethnicity | 0 | 1 | ... | 100 |
 | ----------- | --------- | - | - | --- | --- |
 | area1       | Asian     |2.1|1.5| ... | 0.3 |
 | area1       | European  |3.0|7.2| ... | 0.1 |
@@ -30,7 +30,7 @@ For example, for a specific area (e.g., ``area1``), the number of people of diff
 
 #### 1.3 Number of people for different gender _vs_ age:
 
-| output_area | gender    | 0 | 1 | ... | 100 |
+| area        | gender    | 0 | 1 | ... | 100 |
 | ----------- | --------- | - | - | --- | --- |
 | area1       | female    |1.0|5.0| ... | 0.4 |
 | area1       | male      |2.0|12.| ... | 5.5 |
