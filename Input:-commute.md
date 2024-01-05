@@ -2,7 +2,8 @@
 
 The Commute dataset is used to simulate commuting in the synthetic population between the origin (e.g., home) and the destination (e.g., work). The dataset shows the number of people using different travel approaches for each origin-destination combination.
 
-The travel approaches in the dataset contains:
+### 4.1 Home and work
+The ``Home and work`` dataset includes the number of people traveling between work and home, the travel approaches in the dataset contains:
 
  - Work_at_home
  - Drive_a_private_car_truck_or_van
