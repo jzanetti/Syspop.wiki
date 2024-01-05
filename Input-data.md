@@ -5,7 +5,7 @@
 
 **Contents:**
 
-- [1. Population](https://github.com/jzanetti/Syspop/wiki/Input-data/_edit#1-population)
+- [1. Population](https://github.com/jzanetti/Syspop/wiki/Input:-population#1-population)
     - [1.1 Number of total people](https://github.com/jzanetti/Syspop/wiki/Input-data/_edit#11-number-of-total-people)
     - [1.2 Number of people for different ethnicities _vs_ age](https://github.com/jzanetti/Syspop/wiki/Input-data/_edit#11-number-of-total-people)
     - [1.3 Number of people for different gender _vs_ age](https://github.com/jzanetti/Syspop/wiki/Input-data/_edit#13-number-of-people-for-different-gender-vs-age)
