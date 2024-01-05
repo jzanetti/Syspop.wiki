@@ -15,3 +15,6 @@
     - [2.2 Geography (each area) location](https://github.com/jzanetti/Syspop/wiki/Input:-geography#22-geography-each-area-location)
     - [2.3 Geography (each entity in an area) location](https://github.com/jzanetti/Syspop/wiki/Input:-geography#23-geography-each-entity-in-an-area-location)
     - [2.4 Geography (each area) social-economic index](https://github.com/jzanetti/Syspop/wiki/Input:-geography#24-geography-each-area-social-economic-index)
+
+- [3. Household](https://github.com/jzanetti/Syspop/wiki/Input:-household)
+    - [3.1 Household composition](https://github.com/jzanetti/Syspop/wiki/Input:-household#31-household-composition-number-of-children)
