@@ -4,7 +4,7 @@ Synthetic population contains several levels of data, which includes:
 
 The dataset provides information on the base population for each area, including:
 
-* People ID
+* Area ID
 * Age
 * Ethnicity
 * Gender
@@ -19,5 +19,7 @@ For example:
 | 3  | 110400      | 23  | female | Maori     |
 | 4  | 110400      | 65  | female | Pacific   |
 | .. | ....        | ..  | ...    | ...       |
+
+Each row of the dataset represent on simulated people.
 
 
