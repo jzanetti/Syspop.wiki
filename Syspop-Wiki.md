@@ -1,4 +1,4 @@
-# Welcome to the Syspop wiki!
+# Welcome page!
 
 Synthetic & Simulated Population (SysPop) is a package that generates synthetic populations, offering the flexibility of scaling using multiple processors or threads. This capability makes it particularly well-suited for conducting extensive simulation experiments on a large scale.
 
