@@ -20,4 +20,4 @@
     - [3.1 Household composition (number of children)](https://github.com/jzanetti/Syspop/wiki/Input:-household#31-household-composition-number-of-children)
 
 - [4. Commute](https://github.com/jzanetti/Syspop/wiki/Input:-commute)
-    - [4.1 Work and home](https://github.com/jzanetti/Syspop/wiki/Input:-commute)
+    - [4.1 Work and home](https://github.com/jzanetti/Syspop/wiki/Input:-commute#41-home-and-work)
