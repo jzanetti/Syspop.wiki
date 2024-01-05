@@ -8,3 +8,5 @@ Household composition is determined by the count of dependent children, with rep
 | area1|  30| 50| 5 | 10| 13|
 | area2|  50| 70|11 | 3 | 23|
 | ...  | ...|...|...|...|...|
+
+The value in the dataset represents the number of household.
