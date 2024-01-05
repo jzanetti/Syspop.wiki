@@ -9,7 +9,7 @@ The dataset provides information on the base population for each area, including
 * Ethnicity
 * Gender
 
-For example:
+For example (Each row of the dataset represent on simulated people):
 
 | id | area        | age | gender | ethnicity |
 | -- |-------------|-----|--------|-----------|
@@ -20,6 +20,7 @@ For example:
 | 4  | 110400      | 65  | female | Pacific   |
 | .. | ....        | ..  | ...    | ...       |
 
-Each row of the dataset represent on simulated people.
-
-
+> To produce the above population, the following data is required:
+>
+> - [Number of people for different ethnicities vs age](https://github.com/jzanetti/Syspop/wiki/Input:-population#12-number-of-people-for-different-ethnicities-vs-age)
+> - [Number of people for different gender vs age](https://github.com/jzanetti/Syspop/wiki/Input:-population#13-number-of-people-for-different-gender-vs-age)
