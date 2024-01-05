@@ -10,5 +10,5 @@
     - [1.2 Number of people for different ethnicities _vs_ age](https://github.com/jzanetti/Syspop/wiki/Input:-population#12-number-of-people-for-different-ethnicities-vs-age)
     - [1.3 Number of people for different gender _vs_ age](https://github.com/jzanetti/Syspop/wiki/Input:-population#13-number-of-people-for-different-gender-vs-age)
 
-- [2. Geography](https://github.com/jzanetti/Syspop/wiki/Input-data/_edit#2-geography)
+- [2. Geography](https://github.com/jzanetti/Syspop/wiki/Input:-geography#2-geography)
 
