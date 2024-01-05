@@ -5,10 +5,12 @@
 
 **Contents:**
 
-- [1. Population data](https://github.com/jzanetti/Syspop/wiki/Input-data/_edit#1-population)
+- [1. Population](https://github.com/jzanetti/Syspop/wiki/Input-data/_edit#1-population)
     - [1.1 Number of total people](https://github.com/jzanetti/Syspop/wiki/Input-data/_edit#11-number-of-total-people)
     - [1.2 Number of people for different ethnicities _vs_ age](https://github.com/jzanetti/Syspop/wiki/Input-data/_edit#11-number-of-total-people)
     - [1.3 Number of people for different gender _vs_ age](https://github.com/jzanetti/Syspop/wiki/Input-data/_edit#13-number-of-people-for-different-gender-vs-age)
+
+- [2. Geography](https://github.com/jzanetti/Syspop/wiki/Input-data/_edit#2-geography)
 
 ## 1. Population
 The base population data includes:
@@ -37,7 +39,7 @@ The age must range from 0 to 100. For example:
 | area2       | Asia      |6.0|5.3| ... | 20.0|
 | ...         | ...       |...|...| ... | ... |
 
-For example, for a specific area (e.g., ``area1``), the number of people of different ethnicities (e.g., Asian, European, Māori, Pacific Island) who are 15 years old matches the total number of people for that age group (e.g., 15 years old), as detailed in Section 1.1.1.
+For example, for a specific area (e.g., ``area1``), the number of people of different ethnicities (e.g., Asian, European, Māori, Pacific Island) who are 15 years old matches the total number of people for that age group (e.g., 15 years old), as detailed in _Section 1.1_.
 
 #### 1.3 Number of people for different gender _vs_ age:
 
@@ -49,4 +51,25 @@ For example, for a specific area (e.g., ``area1``), the number of people of diff
 | area2       | female    |4.0|19.| ... | 15.0|
 | ...         | ...       |...|...| ... | ... |
 
-For example, for a specific area (e.g., ``area1``), the number of people of different genders (e.g., male and female) who are 15 years old matches the total number of people for that age group (e.g., 15 years old), as detailed in Section 1.1.1.
+For example, for a specific area (e.g., ``area1``), the number of people of different genders (e.g., male and female) who are 15 years old matches the total number of people for that age group (e.g., 15 years old), as detailed in _Section 1.1_.
+
+## 2. Geography
+Geography data include the following:
+- Geography hierarchy
+
+#### 2.1 Geography hierarchy
+The package facilitates a hierarchical geography structure comprising three levels, progressing from larger to smaller entities: region, super area, and area:
+
+![geography_hierarchy](https://github.com/jzanetti/Syspop/blob/main/etc/wiki_img/geography_hierarchy.PNG)
+
+The data is presented as follows:
+
+|   region   | super_area    | super_area_name | area |
+|   -------  | ---------     | --------------- | ---- |
+|     ...    | ...           | ...             | ...  |
+|  Auckland  | 50010         | Te Hiku         |10010 |
+|  Auckland  | 50010         | North City      |11010 |
+|  Auckland  | 50011         | City Centre     |30030 |
+|     ...    | ...           | ...             | ...  |
+
+
