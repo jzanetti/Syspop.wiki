@@ -1,2 +1,1 @@
-
-**SysPop** requires specific mandatory input data along with some optional ones. This section offers an overview of the data utilized in the package.
+SysPop is a package that generates synthetic populations, offering the flexibility of scaling using multiple processors or threads. This capability makes it particularly well-suited for conducting extensive simulation experiments on a large scale.
