@@ -6,5 +6,4 @@ SysPop is developed at [ESR](https://www.esr.cri.nz/home/about-esr/), led by Sij
 _This page provides an overview and instructions for using the package._
 
 ## Contents:
-* [Inputs](https://github.com/jzanetti/Syspop/wiki/Input-data)
-    * Population
+* [Input data](https://github.com/jzanetti/Syspop/wiki/Input-data)
