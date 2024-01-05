@@ -4,6 +4,7 @@ Geography data include the following:
 - Geography hierarchy
 - Geography (each area) location
 - Geography (each entity in an area) location
+- Geography (each area) social-economic index
 
 #### 2.1 Geography hierarchy
 The package facilitates a hierarchical geography structure comprising three levels, progressing from larger to smaller entities: region, super area, and area:
@@ -39,4 +40,14 @@ The location (for every entity) for each geographic area such as:
 
 _Note that each area contains multiple entities (therefore there are multiple combinations of latitude and longitude)_
  
+#### 2.4 Geography (each area) social-economic index
 
+The social economic index for each area such as:
+
+|   area | socialeconomic_centile |
+|   ---- | -------                |
+|  10010 | 10.0                   |
+|  11010 | 9.5                    |
+|  ...   | ...                    |
+
+The higher the socioeconomic centile, the higher the living standard of the area. The socioeconomic index may be NaN.
