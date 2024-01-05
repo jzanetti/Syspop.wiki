@@ -2,6 +2,8 @@
 ## 2. Geography
 Geography data include the following:
 - Geography hierarchy
+- Geography (each area) location
+- Geography (each entity in an area) location
 
 #### 2.1 Geography hierarchy
 The package facilitates a hierarchical geography structure comprising three levels, progressing from larger to smaller entities: region, super area, and area:
@@ -16,3 +18,25 @@ The data is presented as follows:
 |  Auckland  | 50010         | North City      |11010 |
 |  Auckland  | 50011         | City Centre     |30030 |
 |     ...    | ...           | ...             | ...  |
+
+#### 2.2 Geography (each area) location
+We also need the location (latitude and longitude) for each geographic area such as:
+
+|   area | latitude | longitude |
+|   ---- | -------  | --------- |
+|  10010 | -34.5    | 172.5     |
+|  11020 | -35.1    | 165.3     |
+|  ...   | ...      | ...       |
+
+#### 2.3 Geography (each entity in an area) location
+The location (for every entity) for each geographic area such as:
+
+|   area | latitude | longitude |
+|   ---- | -------  | --------- |
+|  10010 | -34.5    | 172.5     |
+|  11010 | -34.6    | 172.3     |
+|  ...   | ...      | ...       |
+
+_Note that each area contains multiple entities (therefore there are multiple combinations of latitude and longitude)_
+ 
+
