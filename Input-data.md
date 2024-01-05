@@ -17,4 +17,4 @@
     - [2.4 Geography (each area) social-economic index](https://github.com/jzanetti/Syspop/wiki/Input:-geography#24-geography-each-area-social-economic-index)
 
 - [3. Household](https://github.com/jzanetti/Syspop/wiki/Input:-household)
-    - [3.1 Household composition](https://github.com/jzanetti/Syspop/wiki/Input:-household#31-household-composition-number-of-children)
+    - [3.1 Household composition (number of children)](https://github.com/jzanetti/Syspop/wiki/Input:-household#31-household-composition-number-of-children)
