@@ -21,3 +21,7 @@
 
 - [4. Commute](https://github.com/jzanetti/Syspop/wiki/Input:-commute)
     - [4.1 Work and home](https://github.com/jzanetti/Syspop/wiki/Input:-commute#41-home-and-work)
+
+- [5. Business](https://github.com/jzanetti/Syspop/wiki/Input:-business)
+    - [5.1 Employer number for each business type](https://github.com/jzanetti/Syspop/wiki/Input:-business#51-employer-number-for-each-business)
+    - [5.2 Employee number (and gender ratio) for each business](https://github.com/jzanetti/Syspop/wiki/Input:-business#52-employee-number-and-gender-ratio-for-each-business)
