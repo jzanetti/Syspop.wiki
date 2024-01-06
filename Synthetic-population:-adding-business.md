@@ -3,7 +3,7 @@
 Individuals in the synthetic population are affiliated with specific companies based on their occupations. This comprehensive dataset is constructed by integrating information from the pre-generated synthetic data:
 
 - [base population](https://github.com/jzanetti/Syspop/wiki/Synthetic-population:-Base-population)
-- [commute data (home and work)](https://github.com/jzanetti/Syspop/wiki/Input:-commute#41-home-and-work)
+- [commute data (home and work)](https://github.com/jzanetti/Syspop/wiki/Synthetic-population:-adding-commute)
 
 and raw input data:
 
