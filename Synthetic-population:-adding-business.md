@@ -50,7 +50,7 @@ have been introduced. The ``area_work`` column denotes the area ID designated fo
 
 ### 3. Shared transportation
 
-Obtaining precise public transportation data, such as the real-time number of buses or the occupancy of a specific vehicle, can be a challenging task. To address this challenge, we rely on a set of assumptions for shared transportation based on the available information:
+Obtaining precise public transportation data, such as the real-time number of buses or the occupancy of a specific vehicle, can be a challenging task. To address this challenge (to make the share transportation simulation as realistic as possible), we rely on a set of assumptions for shared transportation based on the available information:
 
 - Users: Utilizing information from commute datasets, we estimate the number of people traveling from one location (A) to another (B) using public transportation.
 
@@ -63,6 +63,8 @@ Using the above information, we can estimate the number of public vehicles (e.g.
 ``number of vehicle`` = (``number of users`` / ``vehicle capacity``) * ``seat usage``
 
 Subsequently, a random vehicle is assigned to an individual utilizing that specific type of public transportation. This approach allows for the generation of realistic scenarios based on the available data and assumptions.
+
+> Note that we can choose whether the transportation routes happy on ``area`` or ``super area`` level (see [geography details](https://github.com/jzanetti/Syspop/wiki/Input:-geography)). For the New Zealand synthetic population, the term ``area`` corresponds to SA2, which proves to be too granular for establishing start/end points for routes. This granularity leads to an excess of small routes, particularly for trains, as it is impractical to have start/end points at every SA2 area. To address this, we make the assumption that routes occur only at the ``super area`` level, providing a more feasible and manageable framework for route planning and implementation.
 
 
 
