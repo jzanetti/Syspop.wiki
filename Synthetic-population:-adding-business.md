@@ -13,9 +13,15 @@ and raw input data:
 
 > It's important to note that the employee counts in both the ``business data`` and ``commute data (home and work)`` are derived from distinct sources. Consequently, there may be discrepancies between the two datasets. In this context, we consider the ``business data`` as the reference standard and align the employee counts from the "commute data (home and work)" to match it.
 
-Between the work and home, we can add the synthetic commute dataset to show how people travel. It is built on top of the [base population](https://github.com/jzanetti/Syspop/wiki/Synthetic-population:-Base-population) and [commute dataset](https://github.com/jzanetti/Syspop/wiki/Input:-commute#4-commute), each individual (e.g., within the working age) is assigned a destination (e.g., work) and the travel method for travelling between origin (e.g., home) and destination (e.g., work).
+> Between the work and home, we can add the synthetic commute dataset to show how people travel. It is built on top of the [base population](https://github.com/jzanetti/Syspop/wiki/Synthetic-population:-Base-population) and [commute dataset](https://github.com/jzanetti/Syspop/wiki/Input:-commute#4-commute), each individual (e.g., within the working age) is assigned a destination (e.g., work) and the travel method for travelling between origin (e.g., home) and destination (e.g., work).
 
-An example of business data is given below, three additional columns, namely ``company``, ``area_work`` and ``travel_mode_work`` have been introduced. The ``area_work`` column denotes the area ID designated for work, while the associated mode of travel is indicated in the ``travel_mode_work`` column (e.g., utilizing a bus, working from home, etc.). In cases where an individual is not employed or lacks work-related travel information, the ``area_work`` is represented as ``-9999``, and the ``travel_mode_work`` is denoted as ``NaN``. The ``company`` indicates the company name with the format of ``<business code>_<business ID>_<area>``
+An example of business data is given below, three additional columns, namely
+
+- ``company``
+- ``area_work`` and 
+- ``travel_mode_work`` 
+
+have been introduced. The ``area_work`` column denotes the area ID designated for work, while the associated mode of travel is indicated in the ``travel_mode_work`` column (e.g., utilizing a bus, working from home, etc.). In cases where an individual is not employed or lacks work-related travel information, the ``area_work`` is represented as ``-9999``, and the ``travel_mode_work`` is denoted as ``NaN``. The ``company`` indicates the company name with the format of ``<business code>_<business ID>_<area>``
 
 
 |   area  | age | gender | ethnicity |      household      |        address        | social_economics | area_work |         travel_mode_work          | company |
