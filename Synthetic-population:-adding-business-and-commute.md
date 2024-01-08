@@ -94,7 +94,18 @@ Subsequently, a random vehicle is assigned to an individual utilizing that speci
 Note that:
 - Each trip is defined between the areas of home and business (e.g., so there is no change of bus/train, and all the travel between home and work is considered as start-to-end service without middle point)
 
-- The choice of transportation routes can be made at either the ``area`` or ``super area`` level (refer to [geography details](https://github.com/jzanetti/Syspop/wiki/Input:-geography)). In the context of the New Zealand synthetic population, 'area' corresponds to SA2, which, due to its granularity, proves to be excessively detailed for establishing start/end points for routes. This granularity results in an abundance of small routes, particularly problematic for trains, where having start/end points at every SA2 area is impractical. To address this issue, we adopt the assumption that routes occur exclusively at the 'super area' level. This assumption provides a more practical and manageable framework for route planning and implementation
+- The choice of transportation routes can be made at either the ``area`` or ``super area`` level (refer to [geography details](https://github.com/jzanetti/Syspop/wiki/Input:-geography)). In the context of the New Zealand synthetic population, 'area' corresponds to SA2, which, due to its granularity, proves to be excessively detailed for establishing start/end points for routes. This granularity results in an abundance of small routes, particularly problematic for trains, where having start/end points at every SA2 area is impractical. To address this issue, we adopt the assumption that routes occur exclusively at the 'super area' level. This assumption provides a more practical and manageable framework for route planning and implementation.
+
+An example of the business + commute dataset looks like:
+
+|   |  area | age | gender | ethnicity |         household         |       address        | social_economics | area_work | travel_mode_work |   company    |   public_transport_trip   |
+|---|-------|-----|--------|-----------|--------------------------|----------------------|------------------|-----------|------------------|--------------|---------------------------|
+|8086| 110700|  59 | female | European  | 110700_1_random48        | (-36.66926, 174.43842)| 5.0              | 112600    | Train            | L_71_112600  | work_Train_50460_50500_0   |
+|8212| 110700|  62 | male   | European  | 110700_0_342             | (-36.66994, 174.40724)| 5.0              | 116100    | Train            | L_116_116100 | work_Train_50460_50610_0   |
+|9450| 110800|  26 | male   | European  | 110800_1_random101       | (-36.46854, 174.46377)| 5.0              | 113000    | Train            | S_20_113000  | work_Train_50410_50480_0   |
+|9489| 110800|  28 | male   | European  | 110800_0_181             | (-36.36644, 174.48658)| 5.0              | 113000    | Train            | S_11_113000  | work_Train_50410_50480_0   |
+|9805| 110800|  43 | male   | European  | 110800_0_143             | (-36.36644, 174.48658)| 5.0              | 113000    | Train            | E_32_113000  | work_Train_50410_50480_0   |
+
 
 
 
