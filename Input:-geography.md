@@ -20,6 +20,8 @@ The data is presented as follows:
 |  Auckland  | 50011         | City Centre     |30030 |
 |     ...    | ...           | ...             | ...  |
 
+For the New Zealand example, ``region`` corresponds to the regional level, ``super_area`` is SA3 level, and ``area`` is the SA2 level.
+
 #### 2.2 Geography (each area) location
 We also need the location (latitude and longitude) for each geographic area such as:
 
