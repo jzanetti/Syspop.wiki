@@ -24,6 +24,7 @@ As noted above, when incorporating business-related data, such as an individual'
 The input data for this are:
 
 - [base population (pre-generated synthetic data)](https://github.com/jzanetti/Syspop/wiki/Synthetic-population:-Base-population)
+- [geography hierarchy data](https://github.com/jzanetti/Syspop/wiki/Input:-geography#21-geography-hierarchy)
 - [business data](https://github.com/jzanetti/Syspop/wiki/Input:-business)
 - [commute dataset](https://github.com/jzanetti/Syspop/wiki/Input:-commute#4-commute)
 
