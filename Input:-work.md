@@ -1,4 +1,4 @@
-## 5.Business data
+## 5. Work data
 
 #### 5.1 Employer number for each business
 Counts of employers for different business codes (e.g., A, B, C, etc.) and specific areas, are required. The following example illustrates this requirement:
