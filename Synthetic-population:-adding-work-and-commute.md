@@ -1,16 +1,8 @@
-# Adding business and commute
+# Adding work and commute
 
 ## 1. Introduction
 
-The business data can include a diverse range of establishments, such as
-
-- companies/employers, 
-- educational institutions, 
-- cinemas, 
-- supermarkets, and 
-- shared transportation services. 
-
-These establishments represent the varied places people frequent or utilize in their daily lives, and share spaces with others. 
+The work dataset represents the varied places people go to work everyday, and share spaces with others. 
 
 People need to travel between their homes and the location of their business (e.g., commuting between home and work). Therefore, commute data is needed here. The commute data includes:
 
@@ -19,22 +11,22 @@ People need to travel between their homes and the location of their business (e.
 - If they use public transportation, information on which vehicle they use (e.g., the bus ID, etc.).
 
 ## 2. Data processing
-As noted above, when incorporating business-related data, such as an individual's employer, it is essential to integrate both the business dataset (e.g., which sector the individual works for) and commute dataset (e.g., information illustrating the commuting patterns between home and work).
+As noted above, when incorporating work-related data, such as an individual's employer, it is essential to integrate both the business dataset (e.g., which sector the individual works for) and commute dataset (e.g., information illustrating the commuting patterns between home and work).
 
 The input data for this are:
 
 - [base population (pre-generated synthetic data)](https://github.com/jzanetti/Syspop/wiki/Synthetic-population:-Base-population)
 - [geography hierarchy data](https://github.com/jzanetti/Syspop/wiki/Input:-geography#21-geography-hierarchy)
-- [business data](https://github.com/jzanetti/Syspop/wiki/Input:-business)
+- [work data](https://github.com/jzanetti/Syspop/wiki/Input:-work)
 - [commute dataset](https://github.com/jzanetti/Syspop/wiki/Input:-commute#4-commute)
 
-### 2.1 Business data:
+### 2.1 Work data:
 
-Individuals in the synthetic population are affiliated with specific business (e.g., an employer or a school etc.) based on their age. This comprehensive dataset is constructed by integrating information from [base population](https://github.com/jzanetti/Syspop/wiki/Synthetic-population:-Base-population) and [business data](https://github.com/jzanetti/Syspop/wiki/Input:-business).
+Individuals in the synthetic population are affiliated with specific business (e.g., an employer or industrial sector) based on business census data. This comprehensive dataset is constructed by integrating information from [base population](https://github.com/jzanetti/Syspop/wiki/Synthetic-population:-Base-population) and [work data](https://github.com/jzanetti/Syspop/wiki/Input:-work).
 
-> For the employer/employee related data, it's important to note that the employee counts in both the ``business data`` and ``commute data (home and work)`` are derived from distinct sources. Consequently, there may be discrepancies between the two datasets. In this context, we consider the ``business data`` as the reference standard and align the employee counts from the ``commute data (home and work)`` to match it.
+> For the employer/employee related data, it's important to note that the employee counts in both the ``work data`` and ``commute data (home and work)`` are derived from distinct sources. Consequently, there may be discrepancies between the two datasets. In this context, we consider the ``work data`` as the reference standard and align the employee counts from the ``commute data (home and work)`` to match it.
 
-An example of business data is shown below, an additional column ``company`` is added in the dataset:
+An example of synthetic work data is shown below, an additional column ``company`` is added in the dataset:
 
 |   area  | age | gender | ethnicity |      household      |        address        | social_economics | company |
 |---------|-----|--------|-----------|----------------------|-----------------------|-------------------|-----------|
