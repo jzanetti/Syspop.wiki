@@ -13,3 +13,11 @@ Synthetic data for schools includes information about individual students within
 
 An example of the data looks like:
 
+|   area  | age | gender | ethnicity |        school         |  region  |
+|---------|-----|--------|-----------|-----------------------|----------|
+| 110400  |  5  | female | European  | 110400_primary_0      | Auckland |
+| 110400  |  5  | male   | European  | 110400_primary_0     | Auckland |
+| 110400  |  5  | female | Maori     | 110400_primary_1     | Auckland |
+| 110400  |  5  | female | European  | 110400_primary_0     | Auckland |
+| 110400  |  5  | male   | European  | 110400_primary_0     | Auckland |
+|   ...   | ... |  ...   |   ...     |          ...         |   ...    |
