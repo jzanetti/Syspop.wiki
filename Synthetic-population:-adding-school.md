@@ -11,6 +11,10 @@ Synthetic data for schools includes information about individual students within
 - Size of School: Each school has a maximum capacity for students. Once a school reaches full capacity, it no longer accepts additional students.
 - Age Limit of School: Schools can only admit students within a predefined age range.
 
+The synthetic data is produced using [Base population (synthetic)](https://github.com/jzanetti/Syspop/wiki/Synthetic-population:-Base-population), [school data](https://github.com/jzanetti/Syspop/wiki/Input:-school), [Geography hierarchy](https://github.com/jzanetti/Syspop/wiki/Input:-geography#21-geography-hierarchy).
+
+The school name is recorded as ``<area>_<school type>_<id>``, where ``<school type``> include primary, secondary and so on. For example, ``110400_primary_1`` means the primary school in the area of 110400, with the ID of 1.
+
 An example of the data looks like:
 
 |   area  | age | gender | ethnicity |        school         |
