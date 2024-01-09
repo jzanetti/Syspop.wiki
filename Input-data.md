@@ -27,3 +27,4 @@
     - [5.2 Employee number (and gender ratio) for each business](https://github.com/jzanetti/Syspop/wiki/Input:-work#52-employee-number-and-gender-ratio-for-each-business)
 
 - [6. School](https://github.com/jzanetti/Syspop/wiki/Input:-school)
+- [7. Hospital](https://github.com/jzanetti/Syspop/wiki/Input:-hospital)
