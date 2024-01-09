@@ -28,3 +28,4 @@
 
 - [6. School](https://github.com/jzanetti/Syspop/wiki/Input:-school)
 - [7. Hospital](https://github.com/jzanetti/Syspop/wiki/Input:-hospital)
+- [8. Shared space](https://github.com/jzanetti/Syspop/wiki/Input:-shared-space)
