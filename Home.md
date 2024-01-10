@@ -10,5 +10,5 @@ _This page provides an overview and instructions for using the package._
 * [Synthetic population](https://github.com/jzanetti/Syspop/wiki/Synthetic-population)
 
 
-- **Utilities**:
+- **Appendix**:
     - [Getting OSM objects](https://github.com/jzanetti/Syspop/wiki/Utility:-Getting-OSM-objects)
