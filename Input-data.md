@@ -3,6 +3,8 @@
 
 > Note: _it is users' responsibilities to create the input data from their own census data (or other data sources). One example is given by using the New Zealand Census data in ``etc/scripts_nz/create_nz_data.py``_
 
+All the input data must be provided in the ``pickle`` format, see [here](https://wiki.python.org/moin/UsingPickle) for details.
+
 **Contents:**
 
 - [1. Population](https://github.com/jzanetti/Syspop/wiki/Input:-population#1-population)
