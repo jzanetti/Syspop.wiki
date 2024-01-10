@@ -6,12 +6,12 @@
 **Contents:**
 
 - [1. Population](https://github.com/jzanetti/Syspop/wiki/Input:-population#1-population)
-    - [1.1 Number of total people](https://github.com/jzanetti/Syspop/wiki/Input:-population#11-number-of-total-people)
-    - [1.2 Number of people for different ethnicities _vs_ age](https://github.com/jzanetti/Syspop/wiki/Input:-population#12-number-of-people-for-different-ethnicities-vs-age)
-    - [1.3 Number of people for different gender _vs_ age](https://github.com/jzanetti/Syspop/wiki/Input:-population#13-number-of-people-for-different-gender-vs-age)
+    - [1.1 Number of people for different ethnicities _vs_ age](https://github.com/jzanetti/Syspop/wiki/Input:-population#12-number-of-people-for-different-ethnicities-vs-age) (required)
+    - [1.2 Number of people for different gender _vs_ age](https://github.com/jzanetti/Syspop/wiki/Input:-population#13-number-of-people-for-different-gender-vs-age) (required)
+    - [1.3 Number of total people](https://github.com/jzanetti/Syspop/wiki/Input:-population#11-number-of-total-people)
 
 - [2. Geography](https://github.com/jzanetti/Syspop/wiki/Input:-geography#2-geography)
-    - [2.1 Geography hierarchy](https://github.com/jzanetti/Syspop/wiki/Input:-geography#21-geography-hierarchy)
+    - [2.1 Geography hierarchy](https://github.com/jzanetti/Syspop/wiki/Input:-geography#21-geography-hierarchy) (required)
     - [2.2 Geography (each area) location](https://github.com/jzanetti/Syspop/wiki/Input:-geography#22-geography-each-area-location)
     - [2.3 Geography (each entity in an area) location](https://github.com/jzanetti/Syspop/wiki/Input:-geography#23-geography-each-entity-in-an-area-location)
     - [2.4 Geography (each area) social-economic index](https://github.com/jzanetti/Syspop/wiki/Input:-geography#24-geography-each-area-social-economic-index)
