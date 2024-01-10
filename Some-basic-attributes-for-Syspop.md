@@ -21,14 +21,14 @@ Attributes can be easily added to the synthetic population. The selection of att
 | Commute                     | Mode of transportation for the agent (e.g., by bus, train, etc.).                                     |
 | **Health Indicators for Each Agent:** |                                                                                                       |
 | Self-rated health           |                                                                                                       |
-| Life satisfaction           | (e.g., high, moderate, low, etc.).                                                                   |
-| Oral health                 | (e.g., good, with removed teeth, all teeth removed).                                                 |
-| Mental health               | (e.g., distress level).                                                                             |
-| Cardiovascular health       | (e.g., high blood pressure, stroke, heart failure, etc.).                                           |
-| Alcohol use                 | (e.g., heavy, moderate, etc.).                                                                      |
-| Tobacco use                 | (e.g., heavy, moderate, etc.).                                                                      |
-| Vaping use                  | (e.g., heavy, moderate, etc.).                                                                      |
-| Illicit drug use            | (e.g., cannabis, cocaine, etc.).                                                                    |
-| Nutrition                   | (e.g., fruit eating, veg eating, etc.).                                                             |
-| Physical activity           | (e.g., active, etc.).                                                                              |
-| Body size                   | (e.g., BMI, etc.).                                                                                 |
+| Life satisfaction           | high, moderate, low, etc.                                                                 |
+| Oral health                 | good, with removed teeth, all teeth removed etc.                                            |
+| Mental health               | distress level etc.                                                                           |
+| Cardiovascular health       | high blood pressure, stroke, heart failure etc.                                          |
+| Alcohol use                 | heavy, moderate etc.                                                                    |
+| Tobacco use                 | heavy, moderate etc.                                                                      |
+| Vaping use                  | heavy, moderate etc.                                                                   |
+| Illicit drug use            | cannabis, cocaine etc.                                                                   |
+| Nutrition                   | fruit eating, veg eating etc.                                                             |
+| Physical activity           | active etc.                                                                             |
+| Body size                   | BMI etc.                                                                                 |
