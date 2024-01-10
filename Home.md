@@ -5,10 +5,11 @@ SysPop is developed at [ESR](https://www.esr.cri.nz/home/about-esr/), led by Sij
 _This page provides an overview and instructions for using the package._
 
 ## Contents:
-* [Motivation: why Syspop and Synthetic population](https://github.com/jzanetti/Syspop/wiki/Motivation:-why-synthetic-population-&-Syspop)
+* [Motivation](https://github.com/jzanetti/Syspop/wiki/Motivation:-why-synthetic-population-&-Syspop)
 * [Input data](https://github.com/jzanetti/Syspop/wiki/Input-data)
-* [Synthetic population](https://github.com/jzanetti/Syspop/wiki/Synthetic-population)
+* [Output data: Synthetic population](https://github.com/jzanetti/Syspop/wiki/Synthetic-population)
 
 
 - **Appendix**:
     - [Getting OSM objects](https://github.com/jzanetti/Syspop/wiki/Utility:-Getting-OSM-objects)
+    - [Some basic synthetic attributes](https://github.com/jzanetti/Syspop/wiki/Some-basic-attributes-for-Syspop)
