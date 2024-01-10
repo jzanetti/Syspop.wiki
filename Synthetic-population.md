@@ -8,3 +8,5 @@ The synthetic population contains several levels of data, which includes:
 - [Adding school](https://github.com/jzanetti/Syspop/wiki/Synthetic-population:-adding-school)
 - [Adding hospital](https://github.com/jzanetti/Syspop/wiki/Synthetic-population:-adding-hospital)
 - [Adding shared space](https://github.com/jzanetti/Syspop/wiki/Synthetic-population:-adding-shared-space)
+
+Besides the base synthetic population as above, we can also collect the location information for different venues when available. For example: ``household``, ``work (company)``, ``school``, ``hospital`` and shared space such as ``supermarket`` and ``restaurant``.
