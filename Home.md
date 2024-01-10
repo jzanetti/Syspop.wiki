@@ -6,8 +6,8 @@ _This page provides an overview and instructions for using the package._
 
 ## Contents:
 * [Motivation](https://github.com/jzanetti/Syspop/wiki/Motivation:-why-synthetic-population-&-Syspop)
-* [Input data: Census](https://github.com/jzanetti/Syspop/wiki/Input-data)
-* [Output data: Synthetic population](https://github.com/jzanetti/Syspop/wiki/Synthetic-population)
+* [Input data (Census)](https://github.com/jzanetti/Syspop/wiki/Input-data)
+* [Output data (Synthetic population)](https://github.com/jzanetti/Syspop/wiki/Synthetic-population)
 * [Usage](https://github.com/jzanetti/Syspop/wiki/Usage)
 
 
