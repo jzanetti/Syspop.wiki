@@ -12,3 +12,16 @@ The synthetic population contains several levels of data, which includes:
 Besides the base synthetic population as above, we can also collect the location information for different venues when available. For example: ``household``, ``work (company)``, ``school``, ``hospital`` and shared space such as ``supermarket`` and ``restaurant``. Details can be found in
 
 - [Adding address](https://github.com/jzanetti/Syspop/wiki/Synthetic-population:-adding-address)
+
+The synthetic population is created step by step depending on the presence of certain dataset:
+
+| name | dependencies | additional if address is needed | base synthetic population needed | 
+| ----- | ----- | ----- | ------ | 
+| base synthetic population (required) | areas to be processed, [number of people for different gender vs age](https://github.com/jzanetti/Syspop/wiki/Input:-population#13-number-of-people-for-different-gender-vs-age), [number of people for different ethnicities vs age:](https://github.com/jzanetti/Syspop/wiki/Input:-population#12-number-of-people-for-different-ethnicities-vs-age) | NA | No |
+| household | [household composition](https://github.com/jzanetti/Syspop/wiki/Input:-household#31-household-composition-number-of-children) | [Geography (each entity in an area) location](https://github.com/jzanetti/Syspop/wiki/Input:-geography#23-geography-each-entity-in-an-area-location) | Yes |
+| social-economics | social-economics data | NA | Yes |
+| work and commute| [employer number for each business](https://github.com/jzanetti/Syspop/wiki/Input:-work#51-employer-number-for-each-business), [employee number (and gender ratio) for each business](https://github.com/jzanetti/Syspop/wiki/Input:-work#52-employee-number-and-gender-ratio-for-each-business), [geography hierarchy](https://github.com/jzanetti/Syspop/wiki/Input:-geography#21-geography-hierarchy) | [Geography (each entity in an area) location](https://github.com/jzanetti/Syspop/wiki/Input:-geography#23-geography-each-entity-in-an-area-location) | Yes |
+| school |  [school data](https://github.com/jzanetti/Syspop/wiki/Input:-school#6-school-data), [geography hierarchy](https://github.com/jzanetti/Syspop/wiki/Input:-geography#21-geography-hierarchy) | NA | Yes |
+| hospital| [hospital data](https://github.com/jzanetti/Syspop/wiki/Input:-hospital#7-hospital-data), [geography hierarchy](https://github.com/jzanetti/Syspop/wiki/Input:-geography#21-geography-hierarchy) | NA | Yes |
+| supermarket | [shared space data (for supermarket)](https://github.com/jzanetti/Syspop/wiki/Input:-shared-space#8-shared-space), [Geography (each area) location](https://github.com/jzanetti/Syspop/wiki/Input:-geography#22-geography-each-area-location) | NA | Yes |
+| restaurant | [shared space data (for restaurant)](https://github.com/jzanetti/Syspop/wiki/Input:-shared-space#8-shared-space), [Geography (each area) location](https://github.com/jzanetti/Syspop/wiki/Input:-geography#22-geography-each-area-location) | NA | Yes |
