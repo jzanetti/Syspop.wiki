@@ -1,6 +1,6 @@
 
 # Validation
-Validation is a crucial step in ensuring the accuracy, reliability, and consistency of synthetic populations. It serves to pinpoint data processing errors and enhances the overall robustness of the generated data.
+Validation is a crucial step in ensuring the accuracy, reliability, and consistency of synthetic populations. It serves to pinpoint data processing errors and enhances the overall robustness of the generated data. An example of the **Syspop** validation is shown [here](https://github.com/jzanetti/Syspop/wiki/Validation-example:-Wellington)
 
 ## Error sources
 The primary source of uncertainties in the produced synthetic population arises from the utilization of ``numpy.random.choice`` to generate individuals from the population pool. For instance, consider the code snippet below, where we aim to create 100 individuals with a gender distribution of 30% male and 70% female:
