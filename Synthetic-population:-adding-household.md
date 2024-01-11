@@ -7,12 +7,18 @@ There are three types of household:
 * a household with two parents (2 adults)
 * a household with a single parent (1 adult)
 * a household with a random size (random number of adults)
+* a household with no adult
 
 A new column ``household`` will be added with the household format as 
 
-    [Area]__[Number of children]__[Household ID]__<sp>
+    [Area]__[Number of children]__[Household ID]
 
-For single parent family, the ``household`` name ends with ``<sp>``.
+``[Household ID]`` is usually represented by:
+
+- ``<ID>``: this represents the ID for a household with two parents (2 adults)
+- ``<ID>_<sp>``: this represents the ID for a household with a single parent (one adult)
+- ``<random><ID>``: this represents the ID for a household with random number of adults
+- ``noadult<ID>``: this represents the ID for a household with no adult
 
 For example, 
 
