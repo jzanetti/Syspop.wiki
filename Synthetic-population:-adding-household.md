@@ -4,9 +4,9 @@ Building on top of the [base population](https://github.com/jzanetti/Syspop/wiki
 
 There are three types of household:
 
-* a household with two parents
-* a household with a single parent
-* a household with a random size
+* a household with two parents (2 adults)
+* a household with a single parent (1 adult)
+* a household with a random size (random number of adults)
 
 A new column ``household`` will be added with the household format as 
 
