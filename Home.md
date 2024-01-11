@@ -13,4 +13,4 @@ _This page provides an overview and instructions for using the package._
 
 - **Appendix**:
     - [Getting OSM objects](https://github.com/jzanetti/Syspop/wiki/Utility:-Getting-OSM-objects)
-    - [Some basic synthetic attributes](https://github.com/jzanetti/Syspop/wiki/Some-basic-attributes-for-Syspop)
+    - [Some basic synthetic attributes for New Zealand data](https://github.com/jzanetti/Syspop/wiki/Some-basic-attributes-for-Syspop)
