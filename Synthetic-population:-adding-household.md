@@ -12,6 +12,8 @@ A new column ``household`` will be added with the household format as
 
     [Area]__[Number of children]__[Household ID]__<sp>
 
+For single parent family, the ``household`` name ends with ``<sp>``.
+
 For example, 
 
 - ``110400_2_47`` means the household with the ID of ``47`` (a household with two parents), the household has ``2`` children in the area of ``110400``
