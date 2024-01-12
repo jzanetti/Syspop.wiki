@@ -33,7 +33,7 @@ This page shows the synthetic population validation for Wellington, New Zealand 
 
 ## 6. Travel modes/methods
 <p align="center">
-    <img src="https://github.com/jzanetti/Syspop/blob/main/etc/wiki_img/validation_example/validation_work_travel_modes.png" alt="Sample Image" width="50%">
+    <img src="https://github.com/jzanetti/Syspop/blob/main/etc/wiki_img/validation_example/validation_work_travel_modes.png" alt="Sample Image" width="75%">
 </p>
 
 ## 7. Travel area (home & work)
