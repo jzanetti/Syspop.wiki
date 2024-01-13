@@ -3,7 +3,9 @@
 Validation is a crucial step in ensuring the accuracy, reliability, and consistency of synthetic populations. It serves to pinpoint data processing errors and enhances the overall robustness of the generated data. An example of the **Syspop** validation is shown [here](https://github.com/jzanetti/Syspop/wiki/Validation-example:-Wellington)
 
 ## Error sources
-The primary source of uncertainties in the produced synthetic population arises from the utilization of ``numpy.random.choice`` to generate individuals from the population pool. For instance, consider the code snippet below, where we aim to create 100 individuals with a gender distribution of 30% male and 70% female:
+1. The primary source of errors primarily stems from inconsistencies across various datasets. For example, consider the variance in child counts between population data and census household data. While the population data may indicate 1000 children, the census household data might only account for 700. Generating a synthetic population necessitates aligning the children in the household dataset with those in the population data. Consequently, this results in a higher number of households in the synthetic population compared to the census count.
+
+2. The uncertainties in the produced synthetic population can also arise from the utilization of ``numpy.random.choice`` to generate individuals from the population pool. For instance, consider the code snippet below, where we aim to create 100 individuals with a gender distribution of 30% male and 70% female:
 
 ```
 gender_candidates = ["male", "female"]
