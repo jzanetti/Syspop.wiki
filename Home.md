@@ -9,6 +9,7 @@ _This page provides an overview and instructions for using the package._
 * [Input data (Census)](https://github.com/jzanetti/Syspop/wiki/Input-data)
 * [Output data (Synthetic population)](https://github.com/jzanetti/Syspop/wiki/Synthetic-population)
 * [Validation](https://github.com/jzanetti/Syspop/wiki/Validation)
+* [Visualization](https://github.com/jzanetti/Syspop/wiki/Visualization)
 * [Usage](https://github.com/jzanetti/Syspop/wiki/Usage)
 
 
