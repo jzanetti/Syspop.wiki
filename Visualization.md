@@ -22,3 +22,21 @@
     - Travelling between home and work
 
 Some examples are given in [vis_examples](https://github.com/jzanetti/Syspop/tree/main/etc/wiki_img/vis_examples)
+
+The visualization for the synthetic population can be produced using:
+
+```
+syspop_vis(
+    output_dir=output_dir,
+    plot_distribution=True,
+    plot_location=True,
+    plot_travel=True,
+    travel_sample_size=250,
+)
+```
+
+where:
+
+* ``plot_distribution``: if plot distribution of age, gender, ethnicity, social economics and travel modes.
+* ``plot_location``: if plot locations of company, hospital, household, supermarket, restaurant and school.
+* ``plot_travel``/``travel_sample_size``: if plot the travel between home and work, and if so, how many agents we want to plot
