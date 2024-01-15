@@ -56,7 +56,7 @@ where:
 
 #### Company heatmap
 <p align="center">
-    <img src="https://github.com/jzanetti/Syspop/blob/main/etc/wiki_img/vis_examples/converted_png/company.PNG" alt="Sample Image" width="45%">
+    <img src="https://github.com/jzanetti/Syspop/blob/main/etc/wiki_img/vis_examples/converted_png/company.PNG" alt="Sample Image" width="75%">
 </p>
 
 #### How people travel heatmap (from the area of 252500)
