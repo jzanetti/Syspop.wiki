@@ -61,40 +61,40 @@ where:
 
 #### How people travel heatmap (from the area of 252500)
 <p align="center">
-    <img src="https://github.com/jzanetti/Syspop/blob/main/etc/wiki_img/vis_examples/converted_png/home_and_work.PNG" alt="Sample Image" width="45%">
+    <img src="https://github.com/jzanetti/Syspop/blob/main/etc/wiki_img/vis_examples/converted_png/home_and_work.PNG" alt="Sample Image" width="75%">
 </p>
 
 #### Hospital heatmap
 <p align="center">
-    <img src="https://github.com/jzanetti/Syspop/blob/main/etc/wiki_img/vis_examples/converted_png/hospital.PNG" alt="Sample Image" width="45%">
+    <img src="https://github.com/jzanetti/Syspop/blob/main/etc/wiki_img/vis_examples/converted_png/hospital.PNG" alt="Sample Image" width="75%">
 </p>
 
 #### Household heatmap
 <p align="center">
-    <img src="https://github.com/jzanetti/Syspop/blob/main/etc/wiki_img/vis_examples/converted_png/household.PNG" alt="Sample Image" width="45%">
+    <img src="https://github.com/jzanetti/Syspop/blob/main/etc/wiki_img/vis_examples/converted_png/household.PNG" alt="Sample Image" width="75%">
 </p>
 
 #### Restaurant heatmap
 <p align="center">
-    <img src="https://github.com/jzanetti/Syspop/blob/main/etc/wiki_img/vis_examples/converted_png/restaurant.PNG" alt="Sample Image" width="45%">
+    <img src="https://github.com/jzanetti/Syspop/blob/main/etc/wiki_img/vis_examples/converted_png/restaurant.PNG" alt="Sample Image" width="75%">
 </p>
 
 #### Primary school heatmap
 <p align="center">
-    <img src="https://github.com/jzanetti/Syspop/blob/main/etc/wiki_img/vis_examples/converted_png/school_primary.PNG" alt="Sample Image" width="45%">
+    <img src="https://github.com/jzanetti/Syspop/blob/main/etc/wiki_img/vis_examples/converted_png/school_primary.PNG" alt="Sample Image" width="75%">
 </p>
 
 #### Primary-Secondary school heatmap
 <p align="center">
-    <img src="https://github.com/jzanetti/Syspop/blob/main/etc/wiki_img/vis_examples/converted_png/school_primary_secondary.PNG" alt="Sample Image" width="45%">
+    <img src="https://github.com/jzanetti/Syspop/blob/main/etc/wiki_img/vis_examples/converted_png/school_primary_secondary.PNG" alt="Sample Image" width="75%">
 </p>
 
 #### Secondary school heatmap
 <p align="center">
-    <img src="https://github.com/jzanetti/Syspop/blob/main/etc/wiki_img/vis_examples/converted_png/school_secondary.PNG" alt="Sample Image" width="45%">
+    <img src="https://github.com/jzanetti/Syspop/blob/main/etc/wiki_img/vis_examples/converted_png/school_secondary.PNG" alt="Sample Image" width="75%">
 </p>
 
 #### Supermarket heatmap
 <p align="center">
-    <img src="https://github.com/jzanetti/Syspop/blob/main/etc/wiki_img/vis_examples/converted_png/supermarket.PNG" alt="Sample Image" width="45%">
+    <img src="https://github.com/jzanetti/Syspop/blob/main/etc/wiki_img/vis_examples/converted_png/supermarket.PNG" alt="Sample Image" width="75%">
 </p>
