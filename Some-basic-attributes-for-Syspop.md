@@ -32,3 +32,4 @@ Attributes can be easily added to the synthetic population. The selection of att
 | Nutrition                   | fruit eating, veg eating etc.                                                             |
 | Physical activity           | active etc.                                                                             |
 | Body size                   | BMI etc.                                                                                 |
+| Immunization status         | for measles, COVID etc. (e.g., can be aggregated from NZ NIR)                            |
