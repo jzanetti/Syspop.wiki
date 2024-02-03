@@ -2,6 +2,13 @@
 
 We generate synthetic population diary data for a day, covering the time range from T00 to T23. Individuals engage in various activities, including household, business/company, commuting, attending school, and visiting shared spaces such as supermarkets and restaurants. These activities are selected from a predefined catalog.
 
+The synthetic diary can be created using:
+```
+from syspop import diary as syspop_diary
+syspop_diary(output_dir="/tmp/syspop")
+```
+where ``output_dir`` refers to the directory where the synthetic population presents (e.g., ``/tmp/syspop/syspop_base.parquet``). The output will be stored in the directory as ``<output_dir>/diaries.parquet``
+
 ## Predefined catalog:
 
 A predefined activity catalog can be defined as below:
