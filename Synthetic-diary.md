@@ -1,0 +1,39 @@
+# Synthetic diary
+
+We generate synthetic population diary data for a day, covering the time range from T00 to T23. Individuals engage in various activities, including household, business/company, commuting, attending school, and visiting shared spaces such as supermarkets and restaurants. These activities are selected from a predefined catalog.
+
+## Predefined catalog:
+
+A predefined activity catalog can be defined as below:
+
+```
+DIARY_CFG = {
+    "worker": {
+        "household": {"weight": 0.25, "time_ranges": [(0, 8), (15, 24)]},
+        "travel": {"weight": 0.15, "time_ranges": [(7, 9), (16, 19)]},
+        "company": {"weight": 0.4, "time_ranges": [(9, 17)]},
+        "supermarket": {"weight": 0.1, "time_ranges": [(8, 9), (17, 20)]},
+        "restaurant": {"weight": 0.1, "time_ranges": [(7, 8), (18, 20)]},
+    },
+    "student": {
+        "household": {"weight": 0.3, "time_ranges": [(0, 8), (15, 24)]},
+        "school": {"weight": 0.5, "time_ranges": [(9, 15)]},
+        "supermarket": {"weight": 0.1, "time_ranges": [(8, 9), (17, 20)]},
+        "restaurant": {"weight": 0.1, "time_ranges": [(7, 8), (18, 20)]},
+    },
+    "default": {
+        "household": {"weight": 0.6, "time_ranges": [(0, 24)]},
+        "supermarket": {"weight": 0.2, "time_ranges": [(8, 9), (17, 20)]},
+        "restaurant": {"weight": 0.2, "time_ranges": [(7, 8), (18, 20)]},
+    },
+}
+```
+The synthetic population is categorized into three groups: ``worker``, ``student``, and ``default`` (individuals not employed or enrolled in studies). Each activity is associated with two keys (``weight`` and ``time_ranges``). For instance, a ``worker`` may engage in the following activities:
+
+* ``household``
+* ``travel``
+* ``company``
+* ``supermarket``
+* ``restaurant``
+
+For example, during different time intervals, such as T00 to T08 or T15 to T24, the person may stay at home. Alternatively, they may go to work between T07 and T09 or between T16 and T19. Notably, at T09, the person could be either at home or at work. The likelihood of a person participating in a particular activity is determined by the associated ``weight``. A higher ``weight`` increases the probability of an individual choosing a specific activity when presented with multiple options.
