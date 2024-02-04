@@ -1,6 +1,6 @@
 ## 8. Shared space
 
-For some spaces that people may visit regularly, and they are usually visited if they are nearby. A few classic examples of such spaces include supermarkets and restaurants. In Syspop, all shared space data should be provided in a similar format with the following information:
+For some spaces that people may visit regularly, and they are usually visited if they are nearby. A few classic examples of such spaces include supermarkets, restaurants and pharmacy. In Syspop, all shared space data should be provided in a similar format with the following information:
 
 - _name_: the name of the space
 - _latitude_: latitude of the space
