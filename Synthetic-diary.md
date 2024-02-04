@@ -9,9 +9,15 @@ syspop_diary(output_dir="/tmp/syspop")
 ```
 where ``output_dir`` refers to the directory where the synthetic population presents (e.g., ``/tmp/syspop/syspop_base.parquet``). The output will be stored in the directory as ``<output_dir>/diaries.parquet``
 
-## Predefined catalog:
+By default, the diary will be set up based on a predefined catalog ``DIARY_CFG`` (as below). However, the user has the freedom to define the customized diary catalog using the argument of ``activities_cfg``. For example:
 
-A predefined activity catalog can be defined as below:
+```
+syspop_diary(output_dir="/tmp/syspop", activities_cfg=<USER DIARY CATALOG>)
+```
+
+## Default catalog:
+
+A default activity catalog can be defined as below:
 
 ```
 
