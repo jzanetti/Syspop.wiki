@@ -1,17 +1,33 @@
 In this workbook, we show step-by-step how to create synthetic population for New Zealand
 
-## Step 1: Collecting the inputs data for running ``Syspop``:
+## Step 1: Collecting the raw input:
 
+### 1.1 Data from IDI and local authorities
 Assuming that we want to store the inputs at the location of ``/tmp/input_test``:
 
 One good place to start with is using the data from ``etc/data/raw_nz_latest``:
 
 ``cp -rf etc/data/raw_nz_latest /tmp/input_test``
 
-Within the above datasets, most data is static (e.g., the data are collected from __IDI__ or other places, see [here](https://github.com/jzanetti/Syspop/wiki/Input-data) for details.). However, some amenities are obtained from OSM and can be dynamically updated:
+### 1.2 Data from OSM
+Within the above datasets, most data is obtained from New Zealand local authorities (e.g., the data are collected from __IDI__ or other places, see [here](https://github.com/jzanetti/Syspop/wiki/Input-data) for details.). However, some amenities are obtained from Open Street Map (OSM):
 
-- Getting the latest amenities information: ``python etc/get_osm_data.py``
-- Copy the latest information to the input directory: ``cp -rf <osm_output> /tmp/input_test``, where ``<osm_output>`` is the directory defined in ``get_osm_data.py``.
+- Getting the latest amenities information by running: ``python etc/get_osm_data.py``
+- Copy the latest information to the input directory: ``cp -rf <osm_output_dir> /tmp/input_test``, where ``<osm_output_dir>`` is the directory defined in ``get_osm_data.py``. For example:
+    ```
+    if __name__ == "__main__":
+        region = NaN  # can be NaN, or sth like Auckland
+        country = "New Zealand"
+        ......
+        output_dir = "etc/data/test"
+    ```
+    where the ``<osm_output_dir>`` in the above case is defined as ``etc/data/test``.
+
+After the above steps, the raw input data directory will contain the files as:
+
+<p align="left">
+    <img src="https://github.com/jzanetti/Syspop/blob/main/etc/wiki_img/raw_inputs_syspop.PNG" alt="Sample Image" width="15%">
+</p>
 
 ## Step 2: Creating the inputs data in the right format:
 
