@@ -3,9 +3,9 @@ In this workbook, we show step-by-step how to create synthetic population for Ne
 ## Step 1: Collecting the raw input:
 
 ### 1.1 Data from IDI and local authorities
-Assuming that we want to store the inputs at the location of ``/tmp/input_test``:
+**Assuming that we want to store the inputs at the location of ``/tmp/input_test``:**
 
-One good place to start with is using the data from ``etc/data/raw_nz_latest``:
+One good place to start with is borrowing the data from ``etc/data/raw_nz_latest``:
 
 ``cp -rf etc/data/raw_nz_latest /tmp/input_test``
 
