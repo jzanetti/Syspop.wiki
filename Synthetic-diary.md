@@ -1,19 +1,25 @@
 # Synthetic diary
 
-We generate synthetic population diary data for a day, covering the time range from T00 to T23. Individuals engage in various activities, including household, business/company, commuting, attending school, and visiting shared spaces such as supermarkets, restaurants or pharmacy. These activities are selected from a predefined catalog.
+We generate synthetic population diary data for a day, covering the time range from T00 to T23. Individuals engage in various activities, including household, business/company, commuting, attending school, and visiting shared spaces such as supermarkets, restaurants or pharmacy. 
+
+These activities can be selected from:
+- A predefined catalog.
+- A LLM created diary (e.g., obtained from ``etc/llm-diary``)
 
 The synthetic diary can be created using:
 ```
 from syspop import diary as syspop_diary
-syspop_diary(output_dir="/tmp/syspop")
+```
+syspop_diary(output_dir="/tmp/syspop", activities_cfg=<USER DIARY CATALOG>, llm_diary_data=<LLM_DIARY_DATA>, map_loc_flag=<MAP_LOC_FLAG>)
+```
 ```
 where ``output_dir`` refers to the directory where the synthetic population presents (e.g., ``/tmp/syspop/syspop_base.parquet``). The output will be stored in the directory as ``<output_dir>/diaries.parquet``
 
-By default, the diary will be set up based on a predefined catalog ``DIARY_CFG`` (as below). However, the user has the freedom to define the customized diary catalog using the argument of ``activities_cfg``. For example:
+- If we want to create the diary from a predefined catalog:
+    - We need to set ``llm_diary_data`` to ``None``.
+    - If there is an external defined activity configuration, we need to set it within ``<USER DIARY CATALOG>``. If it is not set, by default, the diary will be set up based on a predefined catalog ``DIARY_CFG``
 
-```
-syspop_diary(output_dir="/tmp/syspop", activities_cfg=<USER DIARY CATALOG>)
-```
+- If we want to create the diary using LLM, we should set ``llm_diary_data`` as the output from the Syspop-LLM model.
 
 ## Default catalog:
 
