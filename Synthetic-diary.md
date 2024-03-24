@@ -9,10 +9,9 @@ These activities can be selected from:
 The synthetic diary can be created using:
 ```
 from syspop import diary as syspop_diary
-```
 syspop_diary(output_dir="/tmp/syspop", activities_cfg=<USER DIARY CATALOG>, llm_diary_data=<LLM_DIARY_DATA>, map_loc_flag=<MAP_LOC_FLAG>)
 ```
-```
+
 where ``output_dir`` refers to the directory where the synthetic population presents (e.g., ``/tmp/syspop/syspop_base.parquet``). The output will be stored in the directory as ``<output_dir>/diaries.parquet``
 
 - If we want to create the diary from a predefined catalog:
