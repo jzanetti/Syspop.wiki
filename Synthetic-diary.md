@@ -1,9 +1,10 @@
 # Synthetic diary
 
-We generate synthetic population diary data for a day, covering the time range from T00 to T23. Individuals engage in various activities, including household, business/company, commuting, attending school, and visiting shared spaces such as supermarkets, restaurants or pharmacy. 
+We produce synthetic population diary entries spanning a full day, encompassing the timeframe from T00 to T23. During this period, individuals partake in a range of activities, including household chores, professional engagements, commuting, educational pursuits, and visits to communal areas like supermarkets, restaurants, or pharmacies.
 
-These activities can be selected from:
-- A predefined catalog.
+These activities can be chosen from either:
+
+- A pre-defined catalog.
 - A LLM created diary (e.g., obtained from ``etc/llm-diary``)
 
 The synthetic diary can be created using:
