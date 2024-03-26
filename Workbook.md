@@ -37,3 +37,7 @@ First we need to edit your local script to identify where the required data come
 ```
 etc/scripts_nz/create_nz_data.py
 ```
+
+> Note that the Step 1 and Step 2 can be run via: ``make create_nz_data`` in the ``makefile``
+
+
