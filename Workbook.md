@@ -2,7 +2,7 @@ In this workbook, we show step-by-step how to create synthetic population for Ne
 
 # Step 1: Prepare data
 
-> Note that the Step 1 and Step 2 can be run via: ``make create_nz_data`` in the ``makefile``
+> Note that the __Step 1.1__ and __Step 1.2__ can be run via: ``make create_nz_data`` in the ``makefile``. In addition, if the __Step 1.3__ is carried out, this command will also copy the LLM diary output to the expected working directory. 
 
 ## Step 1.1: Collecting the raw input:
 
