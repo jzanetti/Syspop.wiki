@@ -1,9 +1,9 @@
 ## 6. School/Kindergarten data
 
-The school data is used to create school in the synthetic area. It contains the following information for a school:
+The school (kindergarten) data is used to create school (kindergarten) in the synthetic area. It contains the following information for a school:
 - age range (min and max)
-- school capacity (e.g., how many students a school can take)
-- school type (e.g., primary or secondary etc.)
+- school/kindergarten capacity (e.g., how many students a school can take)
+- school/kindergarten type (e.g., kindergarten, primary or secondary etc.)
 - location (including area and latitude/longitude)
 
 An example of input school data looks like:
@@ -18,12 +18,13 @@ An example of input school data looks like:
 
 We also have the data for daycare/kindergarten. An example of the daycare data looks like:
 
-| area | name | max_students | latitude | longitude |
-|:----:|:----:|:------------:|:--------:|:---------:|
-|100800|Anne West Kindergarten|30|-35.118228|173.258565|
-|101100|Doubtless Bay Kindergarten|30|-34.994478|173.46473|
-|100700|Mission Place Kindergarten|30|-35.11608|173.270685|
-|103500|Hillcrest Kindergarten|0|-35.405553|173.796409|
-|103900|Waitangi Kindergarten|30|-35.278121|174.081808|
+|   area   | max_students |      sector       |  latitude  |  longitude  | age_min | age_max |
+|:--------:|:------------:|:-----------------:|:----------:|:-----------:|:-------:|:-------:|
+|  133400  |       30      |     kindergarten | -36.851138 | 174.760643  |   1|   5|
+|  167100  |      30    | kindergarten | -36.841742 | 175.696738  |    1    |   5|
+|  358500  |       58     |      kindergarten | -46.207408 | 168.541883  |    1    |   5|
+|  101100  |      23     | kindergarten | -34.994245 | 173.463766  |    1   |   5|
+|  106600  |      20    |     kindergarten | -35.713358 | 174.318881  |   1    |   5|
+
 
 
