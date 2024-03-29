@@ -4,7 +4,7 @@ The synthetic population contains several levels of data, which includes:
 - [Adding household information](https://github.com/jzanetti/Syspop/wiki/Synthetic-population:-adding-household)
 - [Adding social economics](https://github.com/jzanetti/Syspop/wiki/Synthetic-population:-adding-socialeconomics)
 - [Adding business and commute](https://github.com/jzanetti/Syspop/wiki/Synthetic-population:-adding-work-and-commute)
-- [Adding school](https://github.com/jzanetti/Syspop/wiki/Synthetic-population:-adding-school)
+- [Adding school and kindergarten](https://github.com/jzanetti/Syspop/wiki/Synthetic-population:-adding-school-and-kindergarten)
 - [Adding hospital](https://github.com/jzanetti/Syspop/wiki/Synthetic-population:-adding-hospital)
 - [Adding shared space](https://github.com/jzanetti/Syspop/wiki/Synthetic-population:-adding-shared-space)
 
