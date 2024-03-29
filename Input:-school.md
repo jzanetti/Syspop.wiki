@@ -1,4 +1,4 @@
-## 6. School data
+## 6. School/Kindergarten data
 
 The school data is used to create school in the synthetic area. It contains the following information for a school:
 - age range (min and max)
