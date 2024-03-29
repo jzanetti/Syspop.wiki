@@ -30,6 +30,6 @@ All the input data must be provided in the [pickle](https://wiki.python.org/moin
     - [5.1 Employer number for each business type](https://github.com/jzanetti/Syspop/wiki/Input:-work#51-employer-number-for-each-business)
     - [5.2 Employee number (and gender ratio) for each business](https://github.com/jzanetti/Syspop/wiki/Input:-work#52-employee-number-and-gender-ratio-for-each-business)
 
-- [6. School](https://github.com/jzanetti/Syspop/wiki/Input:-school)
+- [6. School/Kindergarten](https://github.com/jzanetti/Syspop/wiki/Input:-school)
 - [7. Hospital](https://github.com/jzanetti/Syspop/wiki/Input:-hospital)
 - [8. Shared space](https://github.com/jzanetti/Syspop/wiki/Input:-shared-space)
