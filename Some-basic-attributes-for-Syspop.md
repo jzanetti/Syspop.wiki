@@ -12,6 +12,7 @@ Attributes can be easily added to the synthetic population. The selection of att
 | Socio-economic Index        | Socio-economic index for each agent.                                                                 |
 | Household                   | The household to which the agent belongs, along with the household address.                           |
 | Occupation                  | The occupation of the agent (e.g., health sector, education, etc., based on the ANZSCO list), or employment status. |
+| Income                      | The income for the agent                                                                              |
 | **Venue and travel:** |                                                                                                       |
 | Company                     | The company where the agent works and its location (e.g., the area where the company is situated).    |
 | School                      | The school the agent attends and its location.                                                       |
@@ -19,6 +20,7 @@ Attributes can be easily added to the synthetic population. The selection of att
 | Hospital                    | Hospital(s) the agent may go to in case of illness.
 | Restaurant                  | Restaurant(s) the agent may visit.    
 | Commute                     | Mode of transportation for the agent (e.g., by bus, train, etc.).                                     |
+| Dwelling                    | Dwelling condition (e.g., dampness, crowdedness etc.)                                                 |
 | **Health Indicators for Each Agent:** |                                                                                                       |
 | Self-rated health           |                                                                                                       |
 | Life satisfaction           | high, moderate, low, etc.                                                                 |
