@@ -8,7 +8,7 @@ The base population data includes:
 
 The age must range from 0 to 100. For example:
 
-#### 1.1 Number of total people:
+#### 1.1 Number of total people _vs_ age:
 
 | area        |  0 | 1 | ... | 100 |
 | ----------- |  - | - | --- | --- |
