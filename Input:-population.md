@@ -1,5 +1,4 @@
 
-## 1. Population
 The base population data includes:
 - Number of total people (all ages, ehnicities and genders)
 - Number of people (scaled to the number of total people) for different ethnicities _vs_ age
@@ -8,7 +7,7 @@ The base population data includes:
 
 The age must range from 0 to 100. For example:
 
-#### 1.1 Number of total people _vs_ age:
+### 1.1 Number of total people _vs_ age:
 
 | area        |  0 | 1 | ... | 100 |
 | ----------- |  - | - | --- | --- |
@@ -16,7 +15,7 @@ The age must range from 0 to 100. For example:
 | area2       |  50| 70| ... | 15  |
 | ...         | ...|...| ... | ... |
 
-#### 1.2 Number of people for different ethnicities _vs_ age:
+### 1.2 Number of people for different ethnicities _vs_ age:
 
 | area        | ethnicity | 0 | 1 | ... | 100 |
 | ----------- | --------- | - | - | --- | --- |
@@ -28,7 +27,7 @@ The age must range from 0 to 100. For example:
 
 For instance, in a given area (e.g., ``area1``), the sum of 15-year-olds from various ethnic backgrounds (such as Asian, European, Māori, and Pacific Island) aligns with the total population count (_Section 1.1_) for that age group.
 
-#### 1.3 Number of people for different gender _vs_ age:
+### 1.3 Number of people for different gender _vs_ age:
 
 | area        | gender    | 0 | 1 | ... | 100 |
 | ----------- | --------- | - | - | --- | --- |
