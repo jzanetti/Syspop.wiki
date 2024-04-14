@@ -26,7 +26,7 @@ The age must range from 0 to 100. For example:
 | area2       | Asia      |6.0|5.3| ... | 20.0|
 | ...         | ...       |...|...| ... | ... |
 
-For example, for a specific area (e.g., ``area1``), the number of people of different ethnicities (e.g., Asian, European, Māori, Pacific Island) who are 15 years old matches the total number of people for that age group (e.g., 15 years old), as detailed in _Section 1.1_.
+For instance, in a given area (e.g., ``area1``), the sum of 15-year-olds from various ethnic backgrounds (such as Asian, European, Māori, and Pacific Island) aligns with the total population count (_Section 1.1_) for that age group.
 
 #### 1.3 Number of people for different gender _vs_ age:
 
@@ -38,4 +38,4 @@ For example, for a specific area (e.g., ``area1``), the number of people of diff
 | area2       | female    |4.0|19.| ... | 15.0|
 | ...         | ...       |...|...| ... | ... |
 
-For example, for a specific area (e.g., ``area1``), the number of people of different genders (e.g., male and female) who are 15 years old matches the total number of people for that age group (e.g., 15 years old), as detailed in _Section 1.1_.
+For instance, in a given area (e.g., ``area1``), the sum of 15-year-olds from different genders (such as male and female) aligns with the total population count (_Section 1.1_) for that age group.
