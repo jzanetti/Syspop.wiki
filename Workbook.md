@@ -14,9 +14,7 @@ Read ``etc/scripts_nz/create_nz_data.bash`` for more details.
 ## Step 1.1: Collecting the raw input:
 
 ### 1.1.1 Data from IDI and local authorities
-Assuming that we want to store the inputs at the location of ``<raw_data_dir>``. One good place to start with is borrowing the data from ``etc/data/raw_nz_latest``:
-
-``cp -rf etc/data/raw_nz_latest <raw_data_dir>``
+First we need to store all the data from IDI and local authorities (e.g., MoH, MoT etc.) in ``<raw_data_dir>``. See an example in ``etc/data/raw_nz_latest``.
 
 ### 1.1.2 Data from OSM
 Within the above datasets, most data is obtained from New Zealand local authorities (e.g., the data are collected from __IDI__ or other places, see [here](https://github.com/jzanetti/Syspop/wiki/Input-data) for details.). However, some amenities are obtained from Open Street Map (OSM). If we want to have updated amenities, we can run 
