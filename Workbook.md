@@ -2,7 +2,7 @@ In this workbook, we show step-by-step how to create synthetic population for Ne
 
 # Step 1: Prepare data
 
-> Note that the required input data for creating synthetic population can be created by running the wrapper ``make create_nz_data`` through the ``makefile``, this command will:
+> Note that the required input data for creating synthetic population can be created by running the wrapper ``make create_nz_data`` through the ``makefile``, this command will be:
 
 >  - Collecting required raw input (Step 1.1)
 >  - Copying the raw input to a predefined directory ``<raw_data_dir>``
