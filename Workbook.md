@@ -47,7 +47,7 @@ After we collect all the required data (from Step 1.1 and Step 1.2), we need to 
 
 First we need to edit your local script to identify where the required data come from: we need to go to ``etc/scripts_nz/funcs/__init__.py``, and change the location in ``RAW_DATA={...}``. Then we can run the script:
 ```
-etc/scripts_nz/create_nz_data.py
+python etc/scripts_nz/create_nz_data.py
 ```
 
 
