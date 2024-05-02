@@ -1,7 +1,7 @@
 
 **SysPop** requires specific mandatory input data along with some optional ones. This section offers an overview of the data utilized in the package.
 
-> _it is users' responsibilities to create the input data from their own census data (or other data sources). One example is given by using the New Zealand Census data in ``etc/scripts_nz/create_nz_data.py``_
+> _it is users' responsibilities to create the input data from their own census data (or other data sources). One example is given by using the New Zealand Census and survey data in ``etc/scripts_nz/create_nz_data.py``_
 
 All the input data must be provided in the [pickle](https://wiki.python.org/moin/UsingPickle) format. Example data for New Zealand can be found at ``etc/data/test_data``
 
