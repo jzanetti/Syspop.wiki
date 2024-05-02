@@ -14,9 +14,7 @@ Read ``etc/scripts_nz/create_nz_data.bash`` for more details.
 ## Step 1.1: Collecting the raw input:
 
 ### 1.1.1 Data from IDI and local authorities
-**Assuming that we want to store the inputs at the location of ``<raw_data_dir>``:**
-
-One good place to start with is borrowing the data from ``etc/data/raw_nz_latest``:
+Assuming that we want to store the inputs at the location of ``<raw_data_dir>``. One good place to start with is borrowing the data from ``etc/data/raw_nz_latest``:
 
 ``cp -rf etc/data/raw_nz_latest <raw_data_dir>``
 
