@@ -49,6 +49,6 @@ python etc/scripts_nz/create_nz_data.py
 ```
 
 # Step 2: Create synthetic data
-
+An sample script is provided in `syspop/run_nz.py`. Alternatively, you can run `make run_syspop_nz` to trigger the workflow
 
 
