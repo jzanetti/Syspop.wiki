@@ -48,6 +48,7 @@ First we need to edit your local script to identify where the required data come
 python etc/scripts_nz/create_nz_data.py
 ```
 
+# Step 2: Create synthetic data
 
 
 
