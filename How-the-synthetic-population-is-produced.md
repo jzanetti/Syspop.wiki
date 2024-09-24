@@ -1,13 +1,13 @@
 # How the synthetic population is produced:
 
-## Ensuring Data Consistency
+## 1. Data preparation
 Data collected from various sources often exhibit inconsistencies due to differences in survey or census methodologies, timing, and other factors. As a result, the same variable might have different values across different surveys, even for the same geographic area.
 
 For instance, the total population reported in the 2018 census might differ from the population figures in immunization records from the same year.
 
 To address these discrepancies, we establish a baseline value, typically derived from the most accurate and reliable source. We then adjust and map the variables from other surveys or censuses to align with this baseline value.
 
-### Aligning population data using probability
+### 1.1 Aligning population data using probability
 We have several sets of population data:
 
 >(A) Population data for different areas.
