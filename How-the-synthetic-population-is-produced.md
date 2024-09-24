@@ -7,11 +7,22 @@ For instance, the total population reported in the 2018 census might differ from
 
 To address these discrepancies, we establish a baseline value, typically derived from the most accurate and reliable source. We then adjust and map the variables from other surveys or censuses to align with this baseline value.
 
-#### Aligning population data
-We have multiple population data, e.g., (A) the population data for different areas, (B) the population data for different areas at different age group, (C) the population data for different area at different age and ethnicity group, and (D) the population data for different areas at different age and gender group. 
+### Aligning population data using probability
+We have several sets of population data:
 
-In the Syspop package, we use the population data for different areas as the baseline. 
-- First we align (B) to (A), for example, if area XXX has 100 people in (A) while only 25 (summed from all age groups) in (B). Then we scaling up the population for the area XXX, for all age groups, by 100/25 = 4.0. From this step, we have the (D) scaled population data for different areas at different age groups.
+>(A) Population data for different areas.
+>
+>(B) Population data for different areas by age group.
+>
+>(C) Population data for different areas by age and ethnicity.
+>
+>(D) Population data for different areas by age and gender.
 
-- 
+In the Syspop package, we use the population data for different areas (A) as the baseline.
+
+- Aligning Age Group Data:
+First, we align (B) with (A). For example, if area XXX has 100 people in (A) but only 25 (summed from all age groups) in (B), we scale up the population for area XXX across all age groups by a factor of 100/25 = 4.0. This gives us (E), the scaled population data for different areas by age group.
+
+- Adjusting for Gender and Ethnicity with probability:
+Next, we convert the gender and ethnicity data ((C) and (D)) into percentages for each age group. For instance, if 60% of 15-year-olds are male and 40% are female, these percentages are applied to the population numbers from (E). This ensures that the adjusted population data by age, ethnicity, and gender aligns with the baseline (A).
 
