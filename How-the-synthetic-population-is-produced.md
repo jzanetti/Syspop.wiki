@@ -46,4 +46,34 @@ The output would be scaled population (grouped by age) by gender (or by ethnicit
 | ...    | ...       | ...      | ...      | ...      | ...      | ...      |
 | 343000 | European  | 3.500435 | 3.500435 | 3.500435 | 3.500435 | 3.500435 |
 
+### 1.2 Creating household
+
+The household has the columns such as:
+- area
+- household composition (number of adults and children)
+- the number of households
+- the percentage of the households for the area
+
+The data looks like:
+
+| area   | adults | children | num | percentage |
+|--------|--------|----------|-----|------------|
+| 100100 | 0      | 1        | 3   | 0.004138   |
+| 100100 | 0      | 2        | 4   | 0.005517   |
+| 100100 | 1      | 0        | 142 | 0.195862   |
+| 100100 | 1      | 1        | 14  | 0.019310   |
+| 100100 | 1      | 2        | 15  | 0.020690   |
+| ...    | ...    | ...      | ... | ...        |
+
+And for each area, we have sth like (extracted from the above):
+| area   | adults | children | num | percentage |
+|--------|--------|----------|-----|------------|
+| 100100 | 0      | 1        | 3   | 0.004138   |
+| 100100 | 0      | 2        | 4   | 0.005517   |
+| 100100 | 1      | 0        | 142 | 0.195862   |
+| 100100 | ...      | ...        | ...| ...|
+| 100100 | 1      | 2        | 15  | 0.020690   |
+| 100100 | 1      | 3        | 3   | 0.004138   |
+
+The percentage sum for the above will be 1.0.
 
