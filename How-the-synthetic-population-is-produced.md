@@ -26,3 +26,24 @@ First, we align (B) with (A). For example, if area XXX has 100 people in (A) but
 - Adjusting for Gender and Ethnicity with probability:
 Next, we convert the gender and ethnicity data ((C) and (D)) into percentages for each age group. For instance, if 60% of 15-year-olds are male and 40% are female, these percentages are applied to the population numbers from (E). This ensures that the adjusted population data by age, ethnicity, and gender aligns with the baseline (A).
 
+The output would be scaled population (grouped by age) by gender (or by ethnicity). For example,
+
+| area   | gender | 0        | 1        | 2        | 3        | 4        | 5        |
+|--------|--------|----------|----------|----------|----------|----------|----------|
+| 100100 | female | 7.280005 | 7.280005 | 7.280005 | 7.280005 | 7.280005 | 7.280005 |
+| 100100 | male   | 8.736007 | 8.736007 | 8.736007 | 8.736007 | 8.736007 | 8.736007 |
+| 100200 | female | 19.352681| 19.352681| 19.352681| 19.352681| 19.352681| 19.352681|
+| 100200 | male   | 20.687349| 20.687349| 20.687349| 20.687349| 20.687349| 20.687349|
+| 100400 | female | 7.048714 | 7.048714 | 7.048714 | 7.048714 | 7.048714 | 7.048714 |
+
+| area   | ethnicity | 0        | 1        | 2        | 3        | 4        |
+|--------|-----------|----------|----------|----------|----------|----------|
+| 100100 | European  | 5.700708 | 5.700708 | 5.700708 | 5.700708 | 5.700708 |
+| 100100 | Maori     | 8.901105 | 8.901105 | 8.901105 | 8.901105 | 8.901105 |
+| 100100 | Pacific   | 1.000124 | 1.000124 | 1.000124 | 1.000124 | 1.000124 |
+| 100100 | Asian     | 0.300037 | 0.300037 | 0.300037 | 0.300037 | 0.300037 |
+| 100100 | MELAA     | 0.100012 | 0.100012 | 0.100012 | 0.100012 | 0.100012 |
+| ...    | ...       | ...      | ...      | ...      | ...      | ...      |
+| 343000 | European  | 3.500435 | 3.500435 | 3.500435 | 3.500435 | 3.500435 |
+
+
