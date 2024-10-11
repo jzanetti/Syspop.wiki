@@ -14,6 +14,18 @@ All the input data must be provided in the [pickle](https://wiki.python.org/moin
     - [1.2 Number of people for different gender _vs_ age](https://github.com/jzanetti/Syspop/wiki/Input:-population#13-number-of-people-for-different-gender-vs-age) (required)
     - [1.3 Number of total people](https://github.com/jzanetti/Syspop/wiki/Input:-population#11-number-of-total-people)
 
+The base population data includes the number of people for different area/ethnicity/age/gender. For example:
+
+|   area   | ethnicity | age | gender | value |
+|----------|-----------|-----|--------|-------|
+| 100100   |     1     |  0  |   1    |  6.0  |
+| 100100   |     1     |  1  |   1    |  9.0  |
+| 100100   |     1     |  2  |   1    |  9.0  |
+| 100100   |     1     |  2  |   2    |  9.0  |
+| 100100   |     1     |  3  |   1    |  9.0  |
+| ...      |    ...    | ... |  ...   |  ...  |
+
+
 - [2. Geography](https://github.com/jzanetti/Syspop/wiki/Input:-geography#2-geography)
     - [2.1 Geography hierarchy](https://github.com/jzanetti/Syspop/wiki/Input:-geography#21-geography-hierarchy) (required)
     - [2.2 Geography (each area) location](https://github.com/jzanetti/Syspop/wiki/Input:-geography#22-geography-each-area-location)
