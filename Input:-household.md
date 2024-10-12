@@ -1,5 +1,3 @@
-## 3. Household composition
-
 Household composition is determined by the count of people and dependent children in a family. For example:
 
 |   area   | adults | children |  num  |
