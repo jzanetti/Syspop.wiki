@@ -1,6 +1,6 @@
 Household composition is determined by the count of people and dependent children in a family. For example:
 
-|   area   | adults | children |  num  |
+|   area   | adults | children |  value|
 |----------|--------|----------|-------|
 | 100100   |   0    |    1     |   3   |
 | 100100   |   0    |    2     |   4   |
