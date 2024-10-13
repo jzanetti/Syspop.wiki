@@ -11,8 +11,6 @@ _This page provides an overview and instructions for using the package._
 * [Output: Synthetic diary](https://github.com/jzanetti/Syspop/wiki/Synthetic-diary)
 * [Validation](https://github.com/jzanetti/Syspop/wiki/Validation)
 * [Visualization](https://github.com/jzanetti/Syspop/wiki/Visualization)
-* [Usage](https://github.com/jzanetti/Syspop/wiki/Usage)
-
 
 - **Appendix**:
     - [Getting OSM objects](https://github.com/jzanetti/Syspop/wiki/Utility:-Getting-OSM-objects)
