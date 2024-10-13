@@ -2,7 +2,7 @@
 
 Counts of employees and employers for different business codes (e.g., A, B, C, etc.) and specific areas. For example, the data looks like:
 
-| area   | business_code | employer_number | employee_number |
+| area   | business_code | employer        | employee        |
 |--------|---------------|-----------------|-----------------|
 | 100100 | A             | 93              | 190             |
 | 100200 | A             | 138             | 190             |
@@ -12,7 +12,7 @@ Counts of employees and employers for different business codes (e.g., A, B, C, e
 
 For each area, the data looks like:
 
-| area   | business_code | employer_number | employee_number |
+| area   | business_code | employer        | employee        |
 |--------|---------------|-----------------|-----------------|
 | 100100 | A             | 93              | 190             |
 | 100100 | C             | 0               | 6               |
