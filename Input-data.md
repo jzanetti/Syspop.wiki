@@ -27,4 +27,4 @@ This command asks a series of questions to prepare the data:
 - **Please enter the LLM diary output**: if the agent diary is required, the LLM based diary data need to be provided
 - **If re-run OSM**: if true, the entire OSM related data, such as the locations of every objects in a map, will be downloaded. This is a very slow process. If false, make sure that raw data directory already contains pre-downloaded OSM data. For example, the latitude and longitude for all supermarkets for the area of interest.
 
-All the input data must be provided in the `parquet` format. Example data for New Zealand can be found at ``etc/data/test_data_latest_v2.0``
+All the input data must be provided in the `parquet` format. Example data for New Zealand can be found at ``etc/data/test_data``
