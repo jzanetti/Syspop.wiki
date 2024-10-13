@@ -27,4 +27,12 @@ This command asks a series of questions to prepare the data:
 - **Please enter the LLM diary output**: _if the agent diary is required, the LLM based diary data need to be provided_
 - **If re-run OSM**: _if true, the entire OSM related data, such as the locations of every objects in a map, will be downloaded. This is a very slow process. If false, make sure that raw data directory already contains pre-downloaded OSM data. For example, the latitude and longitude for all supermarkets for the area of interest._
 
-All the input data must be provided in the `parquet` format. Example data for New Zealand can be found at ``etc/data/test_data``
+All the input data must be provided in the `parquet` format. Example data for New Zealand can be found at ``etc/data/test_data``.
+
+After the data is being created, in **Syspop**, the New Zealand data can be loaded using:
+
+```
+from syspop.python.input import new_zealand
+nz_data = new_zealand()
+```
+
