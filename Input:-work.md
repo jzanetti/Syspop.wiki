@@ -1,6 +1,5 @@
-## 5. Work data
+## Work data
 
-#### 5.1 Employer number for each business
 Counts of employees and employers for different business codes (e.g., A, B, C, etc.) and specific areas. For example, the data looks like:
 
 | area   | business_code | employer_number | employee_number |
