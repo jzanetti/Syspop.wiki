@@ -16,4 +16,3 @@ _This page provides an overview and instructions for using the package._
     - [Getting OSM objects](https://github.com/jzanetti/Syspop/wiki/Utility:-Getting-OSM-objects)
     - [Some basic synthetic attributes for New Zealand data](https://github.com/jzanetti/Syspop/wiki/Some-basic-attributes-for-Syspop)
     - [Workbook](https://github.com/jzanetti/Syspop/wiki/Workbook-for-New-Zealand)
-    - [How the synthetic population is produced](https://github.com/jzanetti/Syspop/wiki/How-the-synthetic-population-is-produced)
