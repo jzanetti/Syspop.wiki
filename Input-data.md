@@ -21,7 +21,7 @@ The New Zealand input data can be created using the command ``make create_nz_dat
 This command asks a series of questions to prepare the data:
 
 - **Please enter the raw input configuration file**: 
-   > _user need to provide input configuration file path, see [here](https://github.com/jzanetti/Syspop/blob/main/etc/scripts_nz/input_v2.0.yml) for details._
+   > _user need to provide input configuration file path, see [here](https://github.com/jzanetti/Syspop/blob/main/etc/scripts_nz/input_cfg.yml) for details._
 - **Please enter the raw_data directory**: 
    > _where the raw data are stored. Those data are provided directly by different government agencies and other sources in New Zealand._
 - **Please enter the conf_data directory**: 
