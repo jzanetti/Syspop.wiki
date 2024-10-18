@@ -7,8 +7,7 @@ _This page provides an overview and instructions for using the package._
 ## Contents:
 * [Motivation](https://github.com/jzanetti/Syspop/wiki/Motivation:-why-synthetic-population-&-Syspop)
 * [Input data](https://github.com/jzanetti/Syspop/wiki/Input-data)
-* [Output: Synthetic population](https://github.com/jzanetti/Syspop/wiki/Synthetic-population)
-* [Output: Synthetic diary](https://github.com/jzanetti/Syspop/wiki/Synthetic-diary)
+* [Diary](https://github.com/jzanetti/Syspop/wiki/Synthetic-diary)
 * [Validation](https://github.com/jzanetti/Syspop/wiki/Validation)
 * [Visualization](https://github.com/jzanetti/Syspop/wiki/Visualization)
 
