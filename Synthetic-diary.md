@@ -1,6 +1,3 @@
-# Synthetic diary
-
-### Introduction
 
 We produce synthetic population diary entries spanning a full day, encompassing the timeframe from T00 to T23. During this period, individuals partake in a range of activities, including household chores, professional engagements, commuting, educational pursuits, and visits to communal areas like supermarkets, restaurants, or pharmacies.
 
