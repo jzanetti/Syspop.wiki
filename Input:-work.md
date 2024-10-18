@@ -1,4 +1,4 @@
-## Work data
+## Employer/employee linked data
 
 Counts of employees and employers for different business codes (e.g., A, B, C, etc.) and specific areas. For example, the data looks like:
 
@@ -20,6 +20,8 @@ For each area, the data looks like:
 | ...    | ...           | ...             | ...             |
 | 100100 | I             | 6               | 9               |
 | 100100 | K             | 6               | 0               |
+
+## Income data
 
 Also, there is income data which looks like:
 
