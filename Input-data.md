@@ -10,7 +10,7 @@ The below shows the input data that can be incorporated using ``Syspop``, while 
 - [Geography](https://github.com/jzanetti/Syspop/wiki/Input:-geography#2-geography)
 - [Household](https://github.com/jzanetti/Syspop/wiki/Input:-household)
 - [Commute](https://github.com/jzanetti/Syspop/wiki/Input:-commute)
-- [Work](https://github.com/jzanetti/Syspop/wiki/Input:-work)
+- [Work and income](https://github.com/jzanetti/Syspop/wiki/Input:-work)
 - [School/Kindergarten](https://github.com/jzanetti/Syspop/wiki/Input:-school-Kindergarten)
 - [Hospital](https://github.com/jzanetti/Syspop/wiki/Input:-hospital)
 - [Shared space](https://github.com/jzanetti/Syspop/wiki/Input:-shared-space)
